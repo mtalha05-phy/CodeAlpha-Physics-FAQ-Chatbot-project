@@ -1,0 +1,4 @@
+nltk==3.10.4
+scikit-learn==1.9.1
+streamlit==1.69.0
+pytest==9.2.0
