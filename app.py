@@ -3,7 +3,7 @@ import streamlit as st
 
 from chatbot import FAQBot
 
-st.set_page_config(page_title="Arduino FAQ Chatbot", page_icon="🔌")
+st.set_page_config(page_title="Physics FAQ Chatbot", page_icon="⚛️")
 
 
 @st.cache_resource
@@ -12,8 +12,8 @@ def load_bot():
 
 
 bot = load_bot()
-st.title("Arduino FAQ Chatbot")
-st.caption("Ask a question about Arduino in your own words.")
+st.title("Physics FAQ Chatbot")
+st.caption("Ask a question about physics in your own words.")
 
 if "history" not in st.session_state:
     st.session_state.history = []

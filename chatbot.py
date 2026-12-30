@@ -9,12 +9,12 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
 FALLBACK = ("Sorry, I don't have an answer for that. "
-            "Try asking about Arduino boards, code, pins, power or uploading.")
+            "Try asking about the branches of physics or their daily-life uses.")
 GREETINGS = {"hi", "hello", "hey", "salam", "assalam o alaikum"}
-# "arduino" appears in almost every question, so it carries no meaning here
+# "physics" appears in almost every question, so it carries no meaning here
 STOP = set("a an the is are am was be do does did i my me we you your it its of to in on "
            "for and or with can could should would will how what which why where when "
-           "tell about please there this that have has use using arduino s whats".split())
+           "tell about please there this that have has use using physics s whats".split())
 _stem = PorterStemmer().stem
 
 
@@ -41,8 +41,8 @@ class FAQBot:
         """Return (faq_or_None, score between 0 and 1)."""
         clean = preprocess(question)
         if not clean:
-            # "What is Arduino?" is made only of stop words
-            if "arduino" in question.lower():
+            # "What is physics?" is made only of stop words
+            if "physics" in question.lower():
                 return self.faqs[0], 1.0
             return None, 0.0
         scores = (0.65 * cosine_similarity(self.words.transform([clean]), self.word_m)[0]
@@ -53,6 +53,6 @@ class FAQBot:
 
     def reply(self, question):
         if question.lower().strip(" !.?") in GREETINGS:
-            return "Hello! Ask me a question about Arduino."
+            return "Hello! Ask me a question about physics."
         faq, _ = self.match(question)
         return faq["a"] if faq else FALLBACK
