@@ -1,0 +1,134 @@
+[
+ {
+  "q": "What is physics?",
+  "alt": [
+   "Define physics"
+  ],
+  "a": "Physics is the science of matter, energy, space and time, and how they interact."
+ },
+ {
+  "q": "What are the types (branches) of physics?",
+  "alt": [
+   "Branches of physics",
+   "Different types of physics",
+   "List the fields of physics"
+  ],
+  "a": "Main branches: mechanics, thermodynamics, electromagnetism, optics, acoustics, quantum mechanics, relativity, nuclear physics, solid-state physics and astrophysics."
+ },
+ {
+  "q": "How is physics used in daily life?",
+  "alt": [
+   "Applications of physics in everyday life",
+   "Why is physics important",
+   "Examples of physics at home"
+  ],
+  "a": "Walking and braking (mechanics), cooking and refrigeration (thermodynamics), electricity and phones (electromagnetism), and spectacles and cameras (optics)."
+ },
+ {
+  "q": "What is the difference between classical and modern physics?",
+  "alt": [
+   "Classical vs modern physics"
+  ],
+  "a": "Classical physics covers everyday sizes and speeds. Modern physics, mainly quantum theory and relativity, is needed for very small or very fast things."
+ },
+ {
+  "q": "What is mechanics and where is it used?",
+  "alt": [
+   "What is mechanics",
+   "Uses of mechanics",
+   "Applications of mechanics",
+   "motion and forces"
+  ],
+  "a": "Mechanics studies motion and forces. Uses: vehicle brakes, levers, sports and bridges."
+ },
+ {
+  "q": "What is thermodynamics and where is it used?",
+  "alt": [
+   "What is thermodynamics",
+   "Uses of thermodynamics",
+   "Applications of thermodynamics",
+   "heat and temperature"
+  ],
+  "a": "Thermodynamics studies heat, work and energy. Uses: refrigerators, air conditioners, engines and pressure cookers."
+ },
+ {
+  "q": "What is electromagnetism and where is it used?",
+  "alt": [
+   "What is electromagnetism",
+   "Uses of electromagnetism",
+   "Applications of electromagnetism",
+   "electricity and magnets"
+  ],
+  "a": "Electromagnetism studies electricity and magnetism. Uses: motors, generators, transformers and radio."
+ },
+ {
+  "q": "What is optics and where is it used?",
+  "alt": [
+   "What is optics",
+   "Uses of optics",
+   "Applications of optics",
+   "study of light, lenses and mirrors"
+  ],
+  "a": "Optics studies light. Uses: spectacles, cameras, microscopes and optical fibres."
+ },
+ {
+  "q": "What is acoustics and where is it used?",
+  "alt": [
+   "What is acoustics",
+   "Uses of acoustics",
+   "Applications of acoustics",
+   "study of sound waves"
+  ],
+  "a": "Acoustics studies sound. Uses: speakers, microphones, hall design and ultrasound scans."
+ },
+ {
+  "q": "What is quantum mechanics and where is it used?",
+  "alt": [
+   "What is quantum mechanics",
+   "Uses of quantum mechanics",
+   "Applications of quantum mechanics",
+   "quantum physics"
+  ],
+  "a": "Quantum mechanics describes atoms and subatomic particles. Uses: lasers, LEDs, transistors and solar cells."
+ },
+ {
+  "q": "What is relativity and where is it used?",
+  "alt": [
+   "What is relativity",
+   "Uses of relativity",
+   "Applications of relativity",
+   "Einstein theory"
+  ],
+  "a": "Relativity is Einstein's theory of space, time and gravity. Uses: GPS satellite clock corrections and particle accelerators."
+ },
+ {
+  "q": "What is nuclear physics and where is it used?",
+  "alt": [
+   "What is nuclear physics",
+   "Uses of nuclear physics",
+   "Applications of nuclear physics",
+   "nucleus and radioactivity"
+  ],
+  "a": "Nuclear physics studies the atomic nucleus. Uses: nuclear power, cancer radiotherapy and smoke detectors."
+ },
+ {
+  "q": "What is solid-state physics and where is it used?",
+  "alt": [
+   "What is solid-state physics",
+   "Uses of solid-state physics",
+   "Applications of solid-state physics",
+   "semiconductors"
+  ],
+  "a": "Solid-state physics studies solid materials. Uses: computer chips, diodes, LEDs and memory storage."
+ },
+ {
+  "q": "What is astrophysics and where is it used?",
+  "alt": [
+   "What is astrophysics",
+   "Uses of astrophysics",
+   "Applications of astrophysics",
+   "stars and galaxies"
+  ],
+  "a": "Astrophysics applies physics to stars, planets and galaxies. Uses: satellite technology spin-offs, space weather forecasts and camera sensors."
+ }
+]
